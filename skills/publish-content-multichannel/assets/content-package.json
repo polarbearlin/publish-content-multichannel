@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "slug": "replace-with-kebab-case-slug",
+  "title": "Replace with article title",
+  "summary": "Replace with a concise summary",
+  "language": "zh-CN",
+  "article": "article.md",
+  "images": [
+    {
+      "path": "images/cover.png",
+      "role": "cover",
+      "alt": "Describe the image"
+    }
+  ],
+  "outputs": {
+    "docx": "article.docx",
+    "x_draft": "x-draft.md"
+  },
+  "targets": {
+    "feishu": "skip",
+    "wechat": "skip",
+    "x": "local-draft"
+  },
+  "sources": []
+}

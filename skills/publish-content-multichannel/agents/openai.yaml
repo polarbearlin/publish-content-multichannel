@@ -1,0 +1,4 @@
+interface:
+  display_name: "多平台内容发布"
+  short_description: "先生成通用封面，再将文章适配到飞书、公众号与 X 草稿"
+  default_prompt: "使用 $publish-content-multichannel 先设计通用封面，再整理文章，并按需发布到飞书、公众号或生成 X 草稿。"
