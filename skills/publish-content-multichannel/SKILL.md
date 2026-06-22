@@ -54,6 +54,8 @@ Require:
 
 Research current facts when needed and keep source URLs. Draft in Markdown around the approved cover direction. Place the cover directly below the title/frontmatter, before the opening paragraph. For Chinese prose, use `humanizer-zh` for the final language pass. Use `documents` when a verified DOCX is required.
 
+For X/Twitter drafts grounded in current public conversation, read [references/x.md](references/x.md) and keep any source packet as research notes before writing the draft.
+
 Read [references/quality-gates.md](references/quality-gates.md) before finalizing editorial content.
 
 ### 4. Build the portable content package

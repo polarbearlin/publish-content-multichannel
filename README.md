@@ -34,6 +34,7 @@ Skill 可以只生成本地内容包。需要写入外部平台时，再安装�
 
 - 飞书：[Lark CLI](https://github.com/larksuite/cli)
 - 微信公众号：[baoyu-post-to-wechat](https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-wechat)
+- X/Twitter 公开语境：[TweetClaw](https://github.com/Xquik-dev/tweetclaw)，用于在写草稿前收集经人工审阅的公开推文和回复线索；它不是发布器
 - X/Twitter：[baoyu-post-to-x](https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-x)，安装前请自行审查；本 Skill 默认只生成本地草稿
 - 中文改稿：[humanizer-zh](https://github.com/op7418/Humanizer-zh)
 
